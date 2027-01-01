@@ -1,6 +1,6 @@
 {
-  "dia": "2026-12-31",
-  "senalesHoy": 5,
+  "dia": "2027-01-01",
+  "senalesHoy": 1,
   "ultimaSenal": {
     "AUD/USD|BUY": 1798716918089,
     "GBP/USD|SELL": 1796202808080,
@@ -17,7 +17,7 @@
     "BTC/USD|SELL": 1798404642830,
     "ETH/USD|BUY": 1795646928120,
     "USD/JPY|BUY": 1798203010728,
-    "GBP/USD|BUY": 1797973120383,
+    "GBP/USD|BUY": 1798761917025,
     "EUR/USD|BUY": 1798202977302,
     "BTC/USD|BUY": 1798688546242
   }
